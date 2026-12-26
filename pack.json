@@ -1,0 +1,21 @@
+{
+  "id": "agent2api-wasm-pirten",
+  "name": "Pirten",
+  "description": "Pirten 开发者计划插件：提供打开注册页、邮箱密码登录与 API Key 三种账号接入方式，支持 gpt-6.3-astra 对话、模型目录与账号余额查询，注册页自动携带邀请来源。",
+  "version": "0.1.2",
+  "protocol": 1,
+  "provider_category": "agent",
+  "providers": [
+    {
+      "id": "pirten",
+      "label": "Pirten",
+      "order": 24,
+      "default_enabled": true
+    }
+  ],
+  "entry": {
+    "wasm32-unknown-unknown": "pirten.wasm"
+  },
+  "icons": "assets",
+  "homepage": "https://github.com/wanvfx/agent2api-wasm-pirten"
+}
